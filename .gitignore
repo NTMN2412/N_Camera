@@ -1,0 +1,25 @@
+# Dependencies / IDE
+/nbproject/
+/.idea/
+/.vscode/
+*.log
+
+# Local env / secrets
+.env
+.env.*
+config/database.local.php
+
+# Uploaded media (keep folders, ignore files)
+/assets/uploads/products/*
+!/assets/uploads/products/.gitkeep
+/assets/uploads/site/*
+!/assets/uploads/site/.gitkeep
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temp
+_smoke.php
+*.tmp
